@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Vazir', sans-serif;
+    direction: rtl;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+    color: #1f2937;
+    line-height: 1.8;
+  }
+
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px 20px;
+  }
+
+  header {
+    text-align: center;
+    padding-bottom: 20px;
+  }
+
+  header h1 {
+    font-size: 30px;
+    color: #111827;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    margin: 20px auto;
+    display: block;
+  }
+
+  .note {
+    background: #ffffff;
+    border-right: 4px solid #3b82f6;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 15px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  }
+
+  h2.section-toggle {
+    background: #3b82f6;
+    color: #fff;
+    padding: 12px 20px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 30px;
+    user-select: none;
+  }
+
+  h2.section-toggle::after {
+    content: " ▼";
+    font-size: 16px;
+    margin-right: 5px;
+  }
+
+  h2.section-toggle.active::after {
+    content: " ▲";
+  }
+
+  #ac-types {
+    display: none;
+    margin-top: 10px;
+  }
+
+  #ac-types a {
+    color: #000000;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  #ac-types a:hover {
+    color: #2c77cc;
+    text-decoration: none;
+  }
+
+  h3 {
+    font-size: 18px;
+    margin: 20px 0 10px;
+    color: #374151;
+  }
+
+  ul {
+    padding-right: 20px;
+  }
+
+  li {
+    margin-bottom: 10px;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  }
+
+  .card h4 {
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  .card ul {
+list-style: none;
+padding: 0;
+}
+
+.card ul.advantages li::before {
+content: "✔";
+color: #10b981; 
+margin-left: 8px;
+}
+
+.card ul.disadvantages li::before {
+content: "✖";
+color: #ef4444;
+margin-left: 8px;
+}
+
+.card ul li {
+padding: 5px 0;
+}
+
+
+.card img {
+max-width: 100%;
+height: auto;
+display: block;
+margin: 20px auto;
+border-radius: 10px;
+box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+
+  @media (max-width: 768px) {
+    header h1 {
+      font-size: 24px;
+    }
+
+    .card {
+      padding: 15px;
+    }
+
+  }
+  #ac-types {
+    display: none;
+    margin-top: 10px;
+    animation: fadeIn 0.4s ease-in-out;
+  }
+  
+  @keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+  }
+  
+
+  body {
+    font-family: sans-serif;
+    background-color: #f3f4f6;
+    padding: 20px;
+  }
+  h2 {
+    color: #1e3a8a;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+  }
+  th, td {
+    border: 1px solid #d1d5db;
+    padding: 12px;
+    text-align: center;
+  }
+  th {
+    background-color: #3b82f6;
+    color: white;
+  }
+  tr:nth-child(even) {
+    background-color: #f9fafb;
+  }
+  .table-container {
+    overflow-x: auto;
+  }
+  
